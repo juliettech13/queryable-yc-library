@@ -1,0 +1,15 @@
+Title: The New Way To Build A Startup
+Author: Garry Tan
+Type: 
+Categories: 
+URL: https://www.ycombinator.com/library/NH-the-new-way-to-build-a-startup
+YouTube: https://www.youtube.com/watch?v=rWUWfj_PqmM
+External link: https://youtu.be/rWUWfj_PqmM
+
+--- Description ---
+In the AI era, startups aren't winning by hiring faster — they're winning by automating as many internal functions as possible. Garry breaks down how tiny teams are beating companies 20x their size by building automations into every workflow, from engineering to ops to customer support.
+
+--- Content ---
+In the AI era, startups aren't winning by hiring faster — they're winning by automating as many internal functions as
+possible. In this episode of Main Function, Garry breaks down how tiny teams are beating companies 20x their size by
+building automations into every workflow, from engineering to ops to customer support.

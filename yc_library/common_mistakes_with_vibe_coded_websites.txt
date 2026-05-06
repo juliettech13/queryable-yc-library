@@ -1,0 +1,16 @@
+Title: Common Mistakes With Vibe Coded Websites
+Author: Aaron Epstein
+Type: 
+Categories: 
+URL: https://www.ycombinator.com/library/NL-common-mistakes-with-vibe-coded-websites
+YouTube: https://www.youtube.com/watch?v=DNSXlBmukck
+External link: https://youtu.be/DNSXlBmukck
+
+--- Content ---
+As no code design tools become more common, so do the pitfalls. You know what they look like - the purple gradients,
+annoying hover effects, sections that fade as you scroll. So how do you avoid a site that feels vibe coded while still
+taking advantage of these new tools?  
+  
+In this episode of Design Review, YC’s Aaron Epstein is joined by Visiting Partner Raphael Schaad, the founder and
+designer of Cron (now Notion Calendar). Together they’ll review user submitted sites with an eye for how to leverage
+these tools and avoid the common vibe coding mistakes.

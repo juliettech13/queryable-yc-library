@@ -1,0 +1,311 @@
+Title: Why Your Startup Website Isn't Converting
+Author: Aaron Epstein
+Type: 
+Categories: 
+URL: https://www.ycombinator.com/library/NF-why-your-startup-website-isn-t-converting
+YouTube: https://www.youtube.com/watch?v=leQ89XSHILw
+External link: https://youtu.be/leQ89XSHILw
+
+--- Description ---
+YC’s Aaron Epstein sat down with Framer co-founder and CEO Jorn van Dijk to review user-submitted websites built using Framer. They share practical advice on how to clearly communicate what your product does, when animation helps (and when it hurts), and how to use Framer’s powerful tools without ending up with a site that feels generic or overly templatized.
+
+--- Content ---
+Jorn van Dijk is the CEO and co-founder of Framer, one of the most influential website design platforms in the world. As
+a designer-turned-founder, Jorn has helped shape how modern startups think about the power of design when telling their
+stories.   
+  
+In this episode of Design Review, YC’s Aaron Epstein sat down with Jorn to review user-submitted websites built using
+Framer. They'll share practical advice on how to clearly communicate what your product does, when animation helps (and
+when it hurts), and how to use Framer’s powerful tools without ending up with a site that feels generic or overly
+templatized.
+
+--- Transcript ---
+Aaron Epstein (host): Today we're joined by Jorn van Dijk, the CEO and co-founder of Framer, the leading website design platform. Jorn is going to use his expert design background to review a bunch of user-submitted websites that were built using Framer. Welcome to another episode of Design Review.
+
+Jorn van Dijk (guest): Welcome, Jorn. Thank you. Thank you for having me.
+
+Aaron Epstein (host): Yeah, thanks so much for joining. Awesome. Well, let's jump into some website reviews. All right, first up we have Luminary. So the AI platform for procurement. Luminary streamlines supply chain operations with always-on systems that monitor, coordinate, and take action from sourcing to delivery. I guess my first reaction is there's a lot going on here. There's a lot of movement, a lot of icons coming in and being spit out.
+
+Jorn van Dijk (guest): The AI platform for procurement, that's clear enough what it is. Um I don't have a immediate need I think for for this solution, but yeah, the the animations um I probably also toned that down a little bit. Um it's cool that it animates, but it's a lot. It's uh there's a lot going on.
+
+Aaron Epstein (host): Two book a demo buttons, so good call to action, but because there's also a lot of orange on the page, I feel like the buttons kinda get lost. Uh they sort of blend into all the other orange that's going on here. Yeah, I'd agree with that.
+
+Jorn van Dijk (guest): Maybe try black or try one one CTA, one large one, and then use the other space. I'll also think that book a demo button. I don't know if the conversion on that generic sort of um CTA, never never that great. Imagine that I'm coming to this website for the very first time. You probably first need to convince me what this is and what it's about before I will do something as dramatic. as booking a demo, which is taking my time and and now I need to be on a call with a person for 20 minutes. So Yep.
+
+Aaron Epstein (host): I feel like there's a lot of these graphics that are kind of like vague generic graphics. And I'm missing something real that can help anchor like what is this? What does the product look like? Yep. What do I use it for?
+
+Jorn van Dijk (guest): Yeah, I would agree with that. Probably screenshots would help. Uh video walkthrough could also help. Um it is a bit high level in speaking about the value proposition. Um and maybe maybe those those two things can make it a bit clearer what we're looking at exactly.
+
+Aaron Epstein (host): We're, I don't know, probably three quarters of the way down the page at this point. And now we're getting into some specific things like a unified supplier inbox, PO tracking, change management. Those are some, I think, tangible things that I can imagine how that works and what somebody would use this for. Okay, so there's a lot of things in here. I think one of the things with these tabs is most people will never click on these. So you have to assume that anything that is behind these tabs, people will never see. Yep.
+
+Jorn van Dijk (guest): There's a there's a cool trick where you can connect that to the scrolling behavior. So as you scroll the page, it goes from procurement operations to supplier collaboration. So you kinda like take the user uh by the hand and show them the context uh or the content of those uh tabs. But I think I think this section could be better if those were uh screenshots of the product. Because that's still pretty generic. Um, you know, I I I don't really know. This this card is not good and then the other one is good. That's kind of what the illustration is hinting at. Or
+
+Aaron Epstein (host): might is this a delete thing to delete this card and this one is to accept this one?
+
+Jorn van Dijk (guest): Yeah, so it's a it's a bit it's a bit abstract um what's going on and uh yeah, a screenshot of the product could maybe solve that.
+
+Aaron Epstein (host): Yeah. Okay, so integrates with all your tools. So, you know, if I have a supply chain business and I use all these other tools, this kind of gives me confidence that I can use it with all of these.
+
+Jorn van Dijk (guest): The way those logos uh animate in and out, it's called uh ticker effect. Which you can use in Framer. Um let's set that to uh point two and then on hover uh you can um make it move by half uh half speed. So it's uh it's a cool effect where I think this is going way too fast. Yeah. So slow that down and then on hover make it so that you can click on it and see something uh about that uh about this feature. Yep. So here you probably want to see how does it integrate with drive. Is that a Is that a two-click action or is that a you know, do I have to install some plug-in? Uh but give the user some context on on on that.
+
+Aaron Epstein (host): How do you feel about the thing where when you scroll, things animate onto the page?
+
+Jorn van Dijk (guest): I depends on how it's done. I've seen many examples where that's done very tastefully and it feels very natural. Uh but it's hard to get that right. Uh so an animation I feel in in general is like pretty challenging to do well. Um because it can can be distracting very fast. If you're making the the animation and it's your first time, then always always ask someone that that has a little bit of experience, like what would you improve here? Yeah. Um because it's easy to go. It's very easy to go overboard with uh transitions.
+
+Aaron Epstein (host): Yeah, what what are the best use cases for animation? Like when would you recommend that people use that?
+
+Jorn van Dijk (guest): Drawing attention to something. That's probably the number one. Um and and making something like overly s uh um obvious. So I think in the header here, like what they're trying to communicate um c can be done can be made very clear with animation but this needs a little bit of work. The thing that I think works is okay, so sources from the left are going through Luminary. Yeah. And then something happens on the right. But that something is extremely vague. Like it's just spitting out some cards with envelopes and phone calls. Yeah. So if I'm talking through it, I actually might understand what it's trying to do, especially now that we've read the the rest of the website. But a new visitor that we were just three month three minutes ago. Right. We'll not spend that much time looking at this animation. So you need to simplify things much more and make it extremely obvious for it uh for it
+
+Aaron Epstein (host): to really work. Yeah, you gotta kinda like beat people over the head with the thing that you're trying to communicate, right? And make it super, super obvious. And then okay, so we get to the bottom and we had a bunch of FAQ stuff, ready to bring AI to your supply chain.
+
+Jorn van Dijk (guest): Yeah, I think I think the last part of the site here is a bit uh generic. I think it's a okay website, but there's a lot of work to be done in in the details and and really nailing this. Um and then especially on the animation front.
+
+Aaron Epstein (host): If you had to give one piece of feedback that's gonna be the highest leverage thing to most improve this, what do you think that would be?
+
+Jorn van Dijk (guest): Well, uh show the product. That W W number one. Like I'm not gonna book a demo without getting us just a little bit of a taste of what the product looks like and how it works. So either just a screenshot or collection of screenshots or a short, you know, two minute video walkthrough. I think that book a demo button should be sh show me video walkthrough or like sh sh show what the product looks like. to give people a a really clear understanding uh of of w w what Luminary will achieve so that I can then maybe book a
+
+Aaron Epstein (host): demo. Yeah, it makes the product more real. I don't know if there's a real product here or if this is just a site they put together really quickly with Framer. And so any evidence that this is real and you know they say that it's trusted by these people. So I I presume there's a product and people are using it, which is helpful. Um but yeah I think my biggest thing is like Visually, a lot of these illustrations look nice and they fit a common theme and brand that they have going on, um, but they don't communicate information to me and they don't help me understand the product or what it actually does. And so that I think is is the biggest area of improvement for me. Awesome. Thank you, Luminary. Okay, next up we've got a lie. Create high quality presentations with AI. Okay, so we got a lot of animation happening with this one too. I guess one thing that's different here is I I feel like I'm seeing parts of the product. And it's clicking around to different templated slides, maybe. Okay, so I think what we're seeing here is this is some type of like PowerPoint Google Slides type thing that makes it easier to edit templates, design slides, um move content around. Looks like it's got uh layout positioning, which most slide products do not have, which would uh that seems pretty cool. Yeah.
+
+Jorn van Dijk (guest): I mean I do think by looking at this hero, I have a gen general understanding of what this product could do. I don't know if the simplification of the product's really helpful, right? This is not what the product looks like. This is they're taking parts of how it works and showing that in this video. So it's a bit you I kinda have to piece together. what you just did is like, oh, it's doing something with themes, it's doing something with layouts without showing me the actual product itself. Yeah. I do really like that bar at the top. Upgrade to pro and get a free 30 minute session to perfect your deck. Mm-hmm. Okay. So that one's positioning it for making decks. And then this one and the attack line's positioning it to create high quality presentations.
+
+Aaron Epstein (host): Yeah, I f I find this um kind of rainbow background a little distracting. It's not Fully a container around what's happening here. Yeah. And so I think that made it uh made it harder for me to orient around what was happening with the the animation that's happening here. Um all right, let's see what else we got here. All right, number two product of the day on product hunt. Just used it, totally crazy, switching from gamma to a lie. Gamma's been in the news with a large fundraise and things seem to be going well for them. So it's clear they're trying to counterposition themselves against gamma here. We've got a lot of quotes. How do you feel about some of these quotes? Like are these the type of thing that resonate with you? Um, especially even as you're thinking about the framer uh product and site.
+
+Jorn van Dijk (guest): I think uh if you scroll up a little bit, I think um if I read a headline like create high quality presentations, the the typically I you need to back that up, right? Like you can't you can't really say that about yourself unless someone You have some proof that people think that these presentations are high quality. Um so I think that positioning wise on the page that kind of works, that they uh put it below the fold. I don't know if the quote uh if the quotes are really speaking to the quality of the presentations. They seem to be a bit more generic. So
+
+Aaron Epstein (host): yeah, I think one of the other things that uh uh resonates with me is they've got a headline here, which is clear, but there's maybe a missed opportunity for like a sub-headline or something that explains literally what this is. Yeah. And we spent the time to follow this and try to piece together and we went through, I don't know, three or four iterations of this uh animation and I think we figured it out after that. But they could have just told us up front. Yeah and that would have saved us a bunch of
+
+Jorn van Dijk (guest): time. Yeah, and most users won't spend that time. That's uh that's uh the hard the hard challenge is like you really have to make it obvious in five to ten seconds. That's that's that's that and actually I think ten seconds is a long is a long time for people to try and figure out uh if this is for them.
+
+Aaron Epstein (host): And it's also not obvious here. Like they said presentations, but like this could be website like sections on a website or something too. So going deeper could be good there. Okay, uh never start from scratch again. Focus on your idea, not tweaking pixels. AI has all the context, you have the control. Okay, so this is uh a variation on a tabbed concept where they've got a timer um for each section to make it easy for people to to see all of them. Can
+
+Jorn van Dijk (guest): you click on the sections? Yep. Okay. Well, I mean this is implemented quite nicely. Yep.
+
+Aaron Epstein (host): Yeah, this is good. I like the big text here. A lot of times when people make tabs, there's like little tiny text or something, and it's real easy to miss. Um, but I like that that it's really big and it draw my attention and I read all of those headlines. Yep. I'm not sure that it communicates specific things about the product. Like I don't think that I read those and then have a better understanding. They're still kind of like marketing speak. You know, like never start from scratch again. Focus on your idea, not tweaking pixels. AI has all the context. You have control. It's like I need the like literal thing to help me understand what I can do with the product, and I still haven't gotten that yet. It's a
+
+Jorn van Dijk (guest): bit uh generic.
+
+Aaron Epstein (host): I mean this uh honestly sounds better. The subheadlines here. Yeah,
+
+Jorn van Dijk (guest): the the sublines are more explanatory than the the headline.
+
+Aaron Epstein (host): And then they disappear, so you have like five seconds until the timer's up and then it goes away. Um, which makes it difficult to to read. But these seem to be the subheadlines here seem to be the most uh compelling explanatory thing for helping me understand what's going on. Um presentations create Okay, so here's some examples, I guess, is what we're seeing here.
+
+Jorn van Dijk (guest): I mean this is good. Yeah. It's giving me an example of of um of what type of output that I can expect. I think um one thing that's hard it depends on the audience, but if you're making a claim that something's really high quality then your your benchmark for what is high quality is different than mine, is different than everyone in the room. And so if you're saying high quality, then this needs to be high quality, right? Like by for everyone's standard.
+
+Aaron Epstein (host): Yeah.
+
+Jorn van Dijk (guest): And so the output that I'm seeing this um generate is looks it looks good, but it's also it's pretty generic, right? I think this type of output it feels a bit templated. Um so I think maybe the positioning of this product could more be about speed and ease of use, uh if that's what they're going for with AI, and less so about, you know, positioning it at i it as like a premium you know, most high quality solution. Yeah. And that's sometimes hard to get right. Like trying to be honest about what the value proposition of your product is versus the things that you also want it to be.
+
+Aaron Epstein (host): Yeah, these do have cons like similar formats but with different skins applied. Yeah. Is is what I'm seeing here. Try for free. So that's good. It's a good call to action down there. Are you compelled
+
+Jorn van Dijk (guest): to try it?
+
+Aaron Epstein (host): Yeah, I think if I wanted to make some presentations and I could just, you know, click this try for free button, I think I probably would. Uh, but this is a missed opportunity. Forced me to sign up. I think it'd be even cooler if I could try it and then when I wanted to export it or, you know, get a share link or something like that, then it forced me to to sign in. So I'm already committed. Yep. Yeah,
+
+Jorn van Dijk (guest): maybe this is a good product to just have the prompt bar on the front page. See if yeah, you know, just let me type in I wanna make a presentation about Y Combinator, see what it generates.
+
+Aaron Epstein (host): Yeah, I I think one of the biggest things is you want people to um get to the aha moment. You know, how can you get somebody to experience the value of the product as quickly as possible? And this is like the biggest blocker you could possibly put up is just log in or create an account. Yeah,
+
+Jorn van Dijk (guest): if you can let people try the product first or even in some some demo modes, it's probably it's probably
+
+Aaron Epstein (host): good. Yeah, I think one of the tricky things also is especially for a product like this, like you're competing against Google Slides. Yeah. You know, which is free and everyone has access to and they've probably already messed around with. And so trying to get people in as quickly as possible, I think is actually really important, making it really frictionless because you're competing against a lot of free stuff also. Awesome. Cool. Thank you, Eli. Next up, we've got JuiceBox.
+
+Jorn van Dijk (guest): Now this looks cool.
+
+Aaron Epstein (host): Win the talent war. Juicebox is the AI recruiting platform that understands who you're looking for. Level up your team with search, CRM and agents. The
+
+Jorn van Dijk (guest): things that uh that uh jump out to me is like they have a pretty um distinct, unique style going for it. And that's something that I immediately notice from the tiny purple button that says new try Juicebox agents to that sort of corner flap situation. Yeah, you can't
+
+Aaron Epstein (host): Can't do anything with it, but
+
+Jorn van Dijk (guest): Yeah. But um it's pretty clear that someone's, you know, been looking at the details of what this looks like. Um if it's an aesthetic that you're that you're excited about or not, that um depends on your own taste. But uh yeah, I think this looks looks pretty interesting. Yeah. Um, if if I understand what it's for, win the talent war and use books. AI recruiting platform, yeah, okay, this understands what you're looking for. So they're saying we will help you find really high quality people based on some inputs, I guess. Yeah. Yeah.
+
+Aaron Epstein (host): That's that's my guess as well. Yeah. I I like this headline, Win the Talent War. Yeah. It gets your attention and I think it also speaks to the people that feel like they're in a talent war, you know, trying to find the best people to come to their company. Yeah. Got a bunch of logos, recognizable companies, which is really cool. Got cursor, cora, perplexity. A lot of these seem like very um like modern uh AI era companies too, which is cool. It's not like a bunch of big dinosaurs. It's it's kind of communicating to me that um modern companies on the cutting edge with AI are using JuiceBox to to help recruit.
+
+Jorn van Dijk (guest): And this is cool. Let's try it.
+
+Aaron Epstein (host): Try it out. Okay. What who you looking to hire? Ooh.
+
+Jorn van Dijk (guest): Um a AI Ford uh video marketer or the Framer Design Team. Just because we were talking about that just now.
+
+Aaron Epstein (host): Uh
+
+Jorn van Dijk (guest): getting hit by the
+
+Aaron Epstein (host): Are you compelled to sign up?
+
+Jorn van Dijk (guest): Oof. I mean I I would now I would probably go back and see what the product looks
+
+Aaron Epstein (host): like first. Okay. So you'd hit the back button here. Yeah. What are the things you'd want to see here? This
+
+Jorn van Dijk (guest): is uh it's already quite good. I think making it more clear what's gonna happen next. Uh I think that illustration's not bad. Welcome to People GPD. I can kinda guess based on the front page messaging, they're gonna help me find people. Um, I think that trusted buys section kind of like uh works as well, just emphasizing that there's a couple of companies already using this. But then this globe situation with a bunch of tiny text is kinda hard. Like expert in HR Tech, okay, so they're saying there's a lot of people around the globe and we can find them for you. So all in all I think um it's okay, but it's a kind of m missed opportunity to let me put something in the prompt box. And instead of doing something with that information and showing it to me, just first uh putting this roadblock
+
+Aaron Epstein (host): up. Okay. So yeah, I think my takeaway is like this is cool. It gets you right to it. You would have tried this. You did try it. Um, but there wasn't enough information for you to like fully go through with it when you hit the roadblock at the next one. And my hunch is that comes down here. Okay. This is cool. So yeah, this is popping in. Okay, now I'm getting more information. This is kind of confusing to me. I guess it's showing me different profiles and then telling me stuff about their experience. No, no,
+
+Jorn van Dijk (guest): no. I I think they're trying to piece give you an example. So it it it it s uh wrote this for us, software engineers in SF working at Series B companies, and then if you were to click that, then these are the candidates that pop
+
+Aaron Epstein (host): up. Okay, that was not obvious to me. Recruiting is being rewritten, adlid precision driven and built for teams that demand speed and results. Okay. How it works. Humans plus agents. Talent discovery across. Okay, so they've indexed a bunch of profiles. Uh they give you insights around them. I don't see insights in here. And then boost replies with automated outreach. Okay, cool.
+
+Jorn van Dijk (guest): I do think that the way that this works, what uh we were just discussing with the other one where you scroll down and just goes through the taps for you automatically. Yep. Shows you a picture of it's still a it's this doesn't feel like the actual UI, but uh you know, a a metaphor of of it. Like this this is clearly saying like we'll give you some charts and bars to look at. Um I don't know if that's all that compelling. I would probably
+
+Aaron Epstein (host): try Yeah, this one I think should be improved. It's not clear to me. Yeah. What's happening here? This one is like, okay, there's a lot of profiles that we found. So that makes sense to me. Um and then this one is it's auto drafting and you see a placeholder first name and cool. Yeah, that seems
+
+Jorn van Dijk (guest): pretty. I do think that uh visually the I I think this looks uh all of this looks pretty fresh and modern. Mm-hmm.
+
+Aaron Epstein (host): Yeah. Yeah, it looks great. Uh and then you can see actually all the way up the top. Juice box raises thirty six million, led by Sequoia.
+
+Jorn van Dijk (guest): That's great. Um congrats, guys.
+
+Aaron Epstein (host): Deploy AI agents for every recruiter. Yeah, they keep popping up all these little cards and this feels overwhelming to me rather than helping me get new information. Yeah. Yeah, they feel like notifications. That's that's the right word. Which is stressful. Um search on autopilot gets better with every hire. Outreach that feels personal. Okay. Um okay. This is a cool way to sh to show off what the integrations are. Yep. Um it's visually interesting. It makes me look at all of them. How top teams win with juice box. Okay, so we got some case studies. Is this a side scroller? It doesn't seem to want to oh, there's a thing here. Okay. CoinTracker saved a bunch of hours. Monte Carlo filled some positions. Okay, cool. See what's coming next in AI driven recruiting. Okay, so product. Okay, so this seems like their product blog or something. Announcing new features. Um that's kind of cool because it tells me like they're just shipping stuff. Um, you know, you can even look at the dates here and October 2nd, October 3rd, October 21st, November 12th. Like that tells me like this product's constantly getting better. Yep. Um then we got an FAQ. Cool. And then call to action. Oof. I
+
+Jorn van Dijk (guest): would make that a sign up. the this part or try
+
+Aaron Epstein (host): it for free. I assume you put in the email and it takes you to the next step. Yeah,
+
+Jorn van Dijk (guest): but why not put that prompt box in here as well? Yeah. And like try to get people in the product. Yeah. I mean this this this also works, but it's just a bit more generic where if you have the opportunity to get some user intent and then yeah. Yep. Everybody needs to do this. Framer also does this. Yeah. It works, right? Like yeah
+
+Aaron Epstein (host): When people want the thing, they sign up. Yeah. Um, another thing maybe that could be interesting is uh based on the query that you put in to show profiles, but maybe they're blurred out or something. And to give people a snippet of like, we've got it, you know, you just gotta put in the thing here and you'll be able to see it. Overall, I I thought this was uh really great website juice box. Like it's clear they've invested the time and it feels unique. It feels like uh a brand that I would remember. Um, and it's all very thoughtful in the way they're communicating the product.
+
+Jorn van Dijk (guest): Like aesthetically I think this looks very, very uh uh modern and and sort of like maybe AI forward in a way. It's a bit brutalist, which I kinda
+
+Aaron Epstein (host): like. That's an on-trend style now.
+
+Jorn van Dijk (guest): Yeah, it it is on-trend. But then the disconnect for me is a bit about okay, but if this is about people It feels very distant from being a people solution, right? It's helping me hire someone. But it's very black and white and the hints of color there, they're pretty sparse, purple, a little bit of blue. And then the name for me with the logo is that that that feels probably the most disconnected from From the solution that it's trying
+
+Aaron Epstein (host): to be. That is a great point. There there aren't a lot of people's faces and humanness to it. I I guess we have a couple avatars there, but uh outside of that there doesn't seem to be much.
+
+Jorn van Dijk (guest): Yeah. I a and I do like that, you know, win the talent war, but it's also kinda it sounds pretty heavy handed for a product that's called juice box. Right. Talent war. See what I'm saying? Yeah. Yeah. A
+
+Aaron Epstein (host): and the style, it's interesting because the style of this actually looks a lot more like an Anduril or Palantir or something like that, right? Which is uh you know, literal war for a lot of them. And uh this is not that finding talent, but uh it definitely got my attention reading that. Awesome. Great job, Juice Box. Next up, we've got Leaping AI. Automate your call center with voice AI. Human-like AI voice agents to replace your whole complex call center. Trusted by enterprises and large call centers to deliver the same or better customer satisfaction than human agents at scale. Okay, so everything about this is telling me this is for large call centers, enterprises at scale, doing better than humans, complex. It's like every word in here is just hitting at like if you have a complex, large call center, like we are the solution for you. Yep. Yeah,
+
+Jorn van Dijk (guest): I think uh the positioning and the text very clear what it is. My first reaction to the layout and how things are looking and feeling is that this it feels more like a consumer thing that I'm looking at because it's a phone with a single person on it. But the messaging is is positioning in a different way. It's saying no this is um for large call centers. And so if if you want me to think about large call centers Show me seven of those phones with a bunch of different people on it. Now I'm thinking about multiple things going on instead of one. Yeah.
+
+Aaron Epstein (host): Okay. So normally when when we take a look at voice AI sites, there's like a play button or like something to start a conversation, to have a conversation with it. Click to answer seems to be a thing, but it was not obvious to me that that's what I should click on to actually try this out. So let's see what happens if I click this. Hello, this is Alex from Leaping AI. Who am I speaking to? Hey, Alex, this is Aaron. Hey, Aaron, nice to meet you. So, what's got you curious about AI and phone calls today? Are you folks at your company looking to automate some of those endless ringing phones? Yeah, we have a call center. It's really complex. Uh I was wondering if you could help me out.
+
+Jorn van Dijk (guest): Oof.
+
+Aaron Epstein (host): Absolutely, Aaron. Complex call centers are my favorite puzzle. Oh, I forgot to mention it's actually overseas also.
+
+Aaron Epstein (host): No worries, Aaron. When you say over some piece, do you mean your call center handles both phone and chat or something else? Oh no, I actually said overseas. Ah, got it. Overseas. Thanks for clarifying, Aaron. Are your call center agents based internationally or are your customers mostly overseas? What's the biggest headache you're running into right now? Trying to coordinate with time zones is a big problem.
+
+Aaron Epstein (host): Oh about time zones, the ultimate boss level. That can be a real pain. It's pretty
+
+Jorn van Dijk (guest): good. Yeah. Yeah. Agents of the I mean you're trying to give it a hard time, but uh you know, good job. Yeah.
+
+Aaron Epstein (host): Yeah, it did well. It rolled with the punches. Um, it understood most of of what I was saying there. I guess my biggest takeaway from the demo is like if I was actually a potential customer, it wasn't driving me to like the problems of that customer. It was just kind of like, oh, tell me about like calls. You know, it should be like, tell me about your call center. Yeah. Something like that. I do
+
+Jorn van Dijk (guest): think that we were just uh talking about animation. I I think this is a uh an an an example of animations done quite well. Um so the pulsing background here, click to answer, it's pretty clear that you know something here you want they they want the user uh want to guide the user to to click on that click to answer button. Yeah. And as you scroll, okay, wow, okay, this is uh immersive. Very cool.
+
+Aaron Epstein (host): It just keeps getting bigger and bigger.
+
+Jorn van Dijk (guest): And more purple.
+
+Aaron Epstein (host): This is interesting. Like it takes over the screen and they get rid of the nav bar, but they keep the like enter your email up there, that call to action.
+
+Jorn van Dijk (guest): Yeah, I think the interactions and the animations here are really immersive, trying to uh pull me in. And I'm happy to see that they're uh showing some more agents here. Um instead of it just being sort of a single player feel. Yeah.
+
+Aaron Epstein (host): Trusted by industry leaders, uh university call center, automating fifty percent of calls. Okay, so some customer social proof here. Got enterprise grade security again, which is important because they were very clear up front that they're going after enterprises. Yep. Uh data in-house, robust guardrails, unit tests, expert experimentation, uh schedule a free consultation. Provide details in here. Um not sure what this is. Yeah, again, this kind of comes back to your like makes me think it happens on an iPhone rather than a call center. I imagine like software being run in distributed systems. Yep. Um, so that feels a little disconnected. More FAQs. And then we got a little hidden footer at the bottom. Very cool.
+
+Jorn van Dijk (guest): Yeah, I think there's a lot of details, uh interaction-wise and animation-wise, that uh that I that I think are um of high quality that are like seem to be Yeah, th it it's got a pretty distinct aesthetic going for uh for it. So the aesthetics I think are are feel polished. I think the interactions are are helpful, not in the way. I think the animations are Pretty awesome. I think my main piece of feedback, if I have to look at this page top to bottom, is that it's clearly trying to position itself as an enterprise large-scale team solution. Yep. But nothing about that aesthetic really drives that home for me. So I would try to figure out how to align that a bit better with what enterprises actually need and and what are some of the use cases that you're trying to solve. I think that demo at the top is pretty awesome. Yep. uh in the fact that it works and it got us to try the product uh without a sign up field and and and kind of like in the browser. Yep. But it it's a bit disconnected from, okay, now what would happen next if I am an enterprise and I want to try this out?
+
+Aaron Epstein (host): Yeah, I think um I don't know, maybe this is stereotypical and not true. Um, but I if he had a headset on, you know, it makes me think like he's at a call center and and I'm gonna demo that. And and even this here click to answer. I found it because I was looking for something like this. I was looking for a play button or or something like that to have a conversation or a phone button, which was here. But um if this kind of had like a pulsing purple glow, you know, that just kind of told me like click on this. This is the next thing that we want you to do. Um I think it's more likely that that would be clicked as well. Overall, like I think this is great. I I think you're right. It's a great example of animations adding value by helping communicate functionality and what the product actually does, which is really great. And overall it looks modern and professional. Yeah, I
+
+Jorn van Dijk (guest): agree. Awesome. Well done, guys. Next up we got
+
+Aaron Epstein (host): the hog. Whoa.
+
+Jorn van Dijk (guest): The hog.
+
+Aaron Epstein (host): It's a lot going on here. Scale your growth. The hog gives you gas. Growth as a service. Unlock the power of full sales and marketing team with AI agents that research, plan, and execute your GTM strategies. Save hundreds of hours of work. All right. All right.
+
+Jorn van Dijk (guest): I mean it definitely uh leaves an impression, the hog. Yeah.
+
+Aaron Epstein (host): I think one of the biggest things. So yeah, obviously in the messaging, right? The hog gives you gas. Like they're they're going for it. Um the first thing that I notice is the font. There's a lot of, you know. Swirly elements here that make it harder to read. Yep. And one thing that stood out to me here too, and and and it looks like it's right, there's two spaces in between the hog and gives.
+
+Jorn van Dijk (guest): Maybe they did that on purpose to create some more is isn't that also between scale and your? Is that one or two? Yeah, that's
+
+Aaron Epstein (host): why it makes me think there's an error here. Yeah. And let's see that yeah, this one is one, this one is one, this one is two. Yeah.
+
+Jorn van Dijk (guest): Spacing uh can be improved.
+
+Aaron Epstein (host): That's the that's the designer curse right there. Like a detail like that that feels very minor, but it leads to that impression of like something is off here. Something is not quite right, even though it's so minor. Um, same thing here, actually. The period has a space from the S to the period. And so when I see this, my takeaway is whoever is behind this is not detail oriented. Yeah.
+
+Jorn van Dijk (guest): But overall I would say like the wrapping, like this needs a max width that doesn't exceed this. Yeah. So it starts here and it ends there. Ideally it starts here, ends there, and you're
+
+Aaron Epstein (host): so there's a funnel, right? Going down to the button. Yeah.
+
+Jorn van Dijk (guest): But the thing that most mostly stands out to me, I mean obviously the name, but then they went for some sort of like emoji as the logo. I don't know what to make of that. Like I don't I don't think that's a very good logo. Uh naming wise. You really want to associate a hog with my growth service? I d I don't know.
+
+Aaron Epstein (host): Yeah, so this is not obvious from here, but um I saw this company's launch recently. Okay. And I believe that hog stands for head of growth. Ooh, okay. Which maybe they should say that, right?
+
+Jorn van Dijk (guest): I mean it I didn't d did you know that? I I would
+
+Aaron Epstein (host): not have known that had I not seen that.
+
+Jorn van Dijk (guest): Yeah. I'm glad to hear that it's not me. Yeah. Okay, so head of growth uh is that's the hog. Yeah. And then uh that's
+
+Aaron Epstein (host): and he gives you gas, which is he gives you growth as a surface. Okay. Okay, so a couple other things that stand out to me. One, the font choices seem random. Yeah. Um, you know, you've got this, you know, script kind of thing going on up here, and then down here it's just kind of, you know, generic like Helvetica or something. Um And then this is weird up here. Login and request a demo. It looks like um a toggle button, but I assume they're both individual buttons, which is strange. Um and then I can't tell what's happening here. There's like a bunch of icons going into the hog, and then paid digital marketing and LinkedIn outreach is coming out. That doesn't make sense to me.
+
+Jorn van Dijk (guest): Yeah, no, this is uh it's uh it it it's a lot to take in. It's not obvious to me what the workflow is that we're trying to sell.
+
+Aaron Epstein (host): Yeah, and and what do they do? I guess like are they research, plan, and execute GTM strategies. And then there's these things. And these are moving kind of fast, so like it's hard for me to read them all. Okay, introducing the hog, the all-in-one marketing and sales tool, one platform for research planning execution. Again, this is like so wide. It feels exhausting to have to like read all the way across the sentence. The hog.ai tracks competitors, listens across social ranks, channels by ROI, and writes the blogs and posts that fuel thought leadership and brand growth. Okay.
+
+Jorn van Dijk (guest): I mean that is clear. And there's a video.
+
+Aaron Epstein (host): Yeah, interestingly, this is our first video, so let's check this out.
+
+Jorn van Dijk (guest): I love truffles, but here's the problem. They're really expensive and incredibly hard to find. This is Hanzo. He's a truffle pig. His job to help me find my precious truffle. Here's the thing. We know that finding your customers can be just as hard. And this is why we created the hog. It's like the Google Maps for customer acquisition. We help you uncover every possible route and highlight the most optimized path to help you reach your customers. The future of Golden Market is not that.
+
+Aaron Epstein (host): This is like a two-minute video.
+
+Jorn van Dijk (guest): Okay. Hey, at least they understand the hog. Yeah. And and and why that's a good reference. It could
+
+Aaron Epstein (host): work. Helps find the truffle, the customers.
+
+Jorn van Dijk (guest): Yeah, yeah, yeah. Yeah, we definitely need to get some max width uh set up.
+
+Aaron Epstein (host): There's a daily action center here. Okay, so now we're starting to see the product. This is the first time we've seen this here. I can't quite tell what's going on. I'm in the hog. I can generate a reply. Um To something on LinkedIn, I guess. So I guess it just centralizes a lot of your social interactions and customer outreach on those platforms, maybe? Yeah. I don't know if that's right. Oh, and then there's an agent center. It's a control room. Okay. Um I can't quite tell what's going on here. There's a lot of text and stuff.
+
+Jorn van Dijk (guest): This is a this is a long landing page, I think. You're you're about a third in.
+
+Aaron Epstein (host): Okay, let's speed up.
+
+Jorn van Dijk (guest): No, not not saying that, but like that's that's typically if you have that much to uh to c to to communicate. Um
+
+Aaron Epstein (host): I wonder if I click on pricing if it just jumps me d yeah, it jumps me down on the page. Okay, we're halfway. Yeah. Get real measurable results. ROI, blah, blah, blah. Here's some people. Uh this doesn't say like what company they're from, so it seems sort of made up. It's just like this guy's ahead of growth and this guy's a VP of marketing. But like where? Have we heard of their company? Are they good? Did you just make this up? Why is every word capitalized here? Um, it makes me think like humans don't write like that. Yeah. And so this feels like it's actually not a direct quote. This one too. The chances that both of these people actually write by capitalizing the first word of every sentence. I don't believe, and therefore I don't believe these are real quotes as a result.
+
+Jorn van Dijk (guest): And that makes you question the numbers that are uh being written down as well. Yeah.
+
+Aaron Epstein (host): Yeah, exactly. It's kind of to your point earlier about it's the little things that kind of subconsciously add up and tell you a story about what's really going on here. Yep. Our features unlock the power of an entire sales and marketing team. Okay, find my customers. All right, so we're just going through a bunch of screenshots here. And then they've got the pricing thing.
+
+Jorn van Dijk (guest): But is this a SaaS product or is it more like a service? Because at at the top they say it's a service.
+
+Aaron Epstein (host): Yeah, they said growth as a service, I guess. Okay. I think they were trying to play on SaaS. Yeah. I think that's what they're trying to do. But you're right. If you just took it as like the service thing, then you would think maybe it's like humans come and help you with it. Like some
+
+Jorn van Dijk (guest): agency that I paid two hundred bucks a month. Right. Yeah.
+
+Aaron Epstein (host): Interestingly, they use the same widget here for the login and request demo, but this one actually feels like it's a toggle to go between monthly and yearly. Yeah. Um if I clicked login. Yeah. So this one actually takes me to a login page. So the problem with this is totally different interaction between the same widget here on the same page, right?
+
+Jorn van Dijk (guest): Yeah, that's very confusing.
+
+Aaron Epstein (host): Hog essentials are always included. That's what our clients say. Again, no company name, business analyst, product designer. Every word is capitalized, sales executive. Um put the names in there to make it more real. The more specific, the better. Okay. And then come work with us. Custom dashboard. Yeah. Okay. So there's just a lot of stuff here, like all on one page, right?
+
+Jorn van Dijk (guest): Yeah. Yeah. There's there's there's uh probably way too much going on. From the overall style, I would say, to to the typography, the layout. It's too much.
+
+Aaron Epstein (host): Yep. It's interesting because I think sometimes founders feel like we gotta put everything in there to tell people all the things. But really what ends up happening is you create a lot of noise that distracts from like the core thing you really want somebody to take away.
+
+Jorn van Dijk (guest): Yeah, I mean for me this was pretty overwhelming. Uh just a piece together the name, what's going on, is it the service, is it the product, what am I buying, what's the problem it solves. Uh and then like you're pointing out, like all the tiny little details adds to a feeling of being a bit overwhelmed.
+
+Aaron Epstein (host): So it seems like our advice here is simplify. Yeah. Pair down in terms of both content and the styles that are on the page. This I don't think was helpful. No. Uh this animation. It's okay to have multiple pages on a website. It's okay. You can put the about stuff on a separate page. You can put pricing on a separate page.
+
+Jorn van Dijk (guest): I do think that's kinda like it fails at the first step. It's like, I I I don't really know what this is. Mm-hmm. So I think a really good exercise for this team to do is to just like put this page to the side. Mm-hmm. make a new one and the only thing that you're allowed to put on there is things that help me understand what it is. Yeah. And then test that on twenty people that don't know what it is. Yeah. And ask them, yep, what do you think this is? From there you can expand and turn it into a more full landing page. But it's a good exercise.
+
+Aaron Epstein (host): Well, product seems really cool. A lot of founders would want to use this, get some growth. For sure. For a a small monthly fee, right?
+
+Jorn van Dijk (guest): I mean, this is everyone's dream. I just like subscribe here and uh my company goes up and to the right.
+
+Aaron Epstein (host): Yep. Awesome. Nice job, the hog. That does it for us. All right. Thank you. This was incredible. Great feedback and and love uh seeing the types of things that you hone in on and that you're looking for when you evaluate uh sites and products. Cool. Yeah,
+
+Jorn van Dijk (guest): thanks for having me. I mean I I enjoyed this a lot. If any of these startups need help. Kai at framer.com. Gladly set you up with uh an expert to help with some of the details.
+
+Aaron Epstein (host): Awesome. Well thank you Jorn for joining and thank you all for watching another episode of Design Review. We'll see you on the next one.

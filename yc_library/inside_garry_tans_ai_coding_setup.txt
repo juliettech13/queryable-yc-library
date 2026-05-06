@@ -1,0 +1,19 @@
+Title: Inside Garry Tan's AI Coding Setup
+Author: Garry Tan
+Type: 
+Categories: 
+URL: https://www.ycombinator.com/library/OW-inside-garry-tan-s-ai-coding-setup
+YouTube: https://www.youtube.com/watch?v=wkv2ifxPpF8
+External link: https://youtu.be/wkv2ifxPpF8
+
+--- Description ---
+GStack is an open-source toolkit built by YC President & CEO Garry Tan that turns Claude Code into an AI engineering team — with skills for office hours, design, code review, QA, and browser testing. In this video, Garry walks through how GStack works, starting with Office Hours, a skill modeled after real YC partner sessions that pressure-tests your idea before you write a line of code.
+
+--- Content ---
+GStack is an open-source toolkit built by YC President & CEO Garry Tan that turns Claude Code into an AI engineering
+team — with skills for office hours, design, code review, QA, and browser testing.
+
+Use it with Claude Code or Codex or Cursor. It's free and open source:
+In this video, Garry walks through how GStack works, starting with Office Hours, a skill modeled after real YC partner
+sessions that pressure-test your idea before you write a line of code. He demos it live, going from idea through
+adversarial review, design mockups, and automated QA in a single session.

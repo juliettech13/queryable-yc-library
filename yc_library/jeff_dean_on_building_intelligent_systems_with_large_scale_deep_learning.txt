@@ -1,0 +1,17 @@
+Title: Jeff Dean on building intelligent systems with large scale deep learning
+Author: Jeff Dean
+Type: 
+Categories: Technical -> Artificial Intelligence, Technical -> Engineering, Technical
+URL: https://www.ycombinator.com/library/5j-jeff-dean-on-building-intelligent-systems-with-large-scale-deep-learning
+YouTube: https://www.youtube.com/watch?v=HcStlHGpjN8
+External link: https://youtu.be/HcStlHGpjN8
+
+--- Description ---
+Jeff Dean is a Google Senior Fellow in the Research Group, where he leads the Google Brain project. He discusses state of the art machine learning research, state of Tensorflow, real-world applications he's excited about, and more.
+
+--- Content ---
+Jeff Dean is a Google Senior Fellow in the Research Group, where he leads the Google Brain project.
+
+He spoke to the [YC AI](https://blog.ycombinator.com/yc-ai/) group this summer. Here are his slides:
+
+{{

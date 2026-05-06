@@ -1,0 +1,14 @@
+Title: The AI Agent Economy Is Here
+Author: Y Combinator
+Type: 
+Categories: 
+URL: https://www.ycombinator.com/library/NK-the-ai-agent-economy-is-here
+YouTube: https://www.youtube.com/watch?v=Q8wVMdwhlh4
+External link: https://youtu.be/Q8wVMdwhlh4
+
+--- Description ---
+With the takeoff of OpenClaw and MoltBook, a new agent-driven economy is taking shape. We took a look at the explosive growth of AI dev tools and whether the time has come for builders to make something agents want.
+
+--- Content ---
+With the takeoff of OpenClaw and MoltBook, a new agent-driven economy is taking shape. We took a look at the explosive
+growth of AI dev tools and whether the time has come for builders to make something agents want.
